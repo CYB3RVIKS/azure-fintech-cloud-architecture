@@ -20,5 +20,4 @@ Availability zones can provide additional protection against failures within a p
 A multi-region architecture could also be considered if the company's availability and disaster recovery requirements justify the additional complexity and cost.
 
 However, moving to Azure does not automatically make an application highly available.
-
 Microsoft provides Service Level Agreements (SLAs) for supported services and configurations, but the company's overall application availability also depends on its architecture, dependencies and operational practices.
