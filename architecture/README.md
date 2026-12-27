@@ -67,6 +67,3 @@ Conceptual architecture and technical analysis. No live Azure resources have bee
 
 Cloud migration is not simply a change in where infrastructure is hosted. It requires deliberate decisions about scalability, reliability, security and cost.
 
-## References
-
-Microsoft Learn — https://learn.microsoft.com/training/
