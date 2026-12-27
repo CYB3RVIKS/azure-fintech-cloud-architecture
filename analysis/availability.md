@@ -1,7 +1,9 @@
 # How High Availability Reduces the Risk of Downtime
 
 Availability is an important security and reliability principle.
+
 An application is useful only if authorized users can access it when needed. For a fintech company, prolonged downtime could affect customer transactions, trust and business operations.
+
 High availability aims to reduce the likelihood and impact of service disruptions by designing systems with redundancy and minimizing single points of failure.
 
 In Azure, the company could consider:
