@@ -5,11 +5,11 @@ An application is useful only if authorized users can access it when needed. For
 High availability aims to reduce the likelihood and impact of service disruptions by designing systems with redundancy and minimizing single points of failure.
 
 In Azure, the company could consider:
-•	Deploying multiple application instances.
-•	Distributing instances across availability zones where supported.
-•	Using a load balancer to distribute traffic.
-•	Monitoring application health.
-•	Configuring appropriate database redundancy.
+-	Deploying multiple application instances.
+-	Distributing instances across availability zones where supported.
+-	Using a load balancer to distribute traffic.
+-	Monitoring application health.
+-	Configuring appropriate database redundancy.
 
 For example, if one application instance becomes unhealthy, a properly configured load balancer can redirect requests to other healthy instances.
 Availability zones can provide additional protection against failures within a particular zone.
