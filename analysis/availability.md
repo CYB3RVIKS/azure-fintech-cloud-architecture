@@ -14,7 +14,11 @@ In Azure, the company could consider:
 -	Configuring appropriate database redundancy.
 
 For example, if one application instance becomes unhealthy, a properly configured load balancer can redirect requests to other healthy instances.
+
 Availability zones can provide additional protection against failures within a particular zone.
+
 A multi-region architecture could also be considered if the company's availability and disaster recovery requirements justify the additional complexity and cost.
+
 However, moving to Azure does not automatically make an application highly available.
+
 Microsoft provides Service Level Agreements (SLAs) for supported services and configurations, but the company's overall application availability also depends on its architecture, dependencies and operational practices.
