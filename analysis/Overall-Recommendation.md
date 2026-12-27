@@ -2,6 +2,7 @@
 
 For the fintech startup, I would recommend evaluating a public cloud migration to Microsoft Azure, with an architecture designed around scalability, reliability, security and cost optimization.
 The proposed approach would include:
+
 •	A public cloud deployment model with private internal resources.
 •	Consumption-based infrastructure provisioning.
 •	Horizontal scaling for fluctuating application workloads.
